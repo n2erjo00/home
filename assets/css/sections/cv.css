@@ -76,7 +76,7 @@
   padding: 0.6rem 1rem;
   background: var(--cv-accent-2);
   color: var(--cv-bg);
-  font-size: 0.8rem;
+  font-size: var(--font-size-2xs);
 }
 
 .cv__body {
@@ -109,12 +109,16 @@
     gap: var(--spacing-xs);
     
     @mixin media-tablet {
-      display: block;  
+      display: block;
     }
 
     figure {
       margin: 0;
       padding: 0;
+
+      img {
+        max-width: 100%;
+      }
 
       figcaption {
         font-size: var(--font-size-xs);
